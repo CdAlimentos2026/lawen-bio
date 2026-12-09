@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>LAWEN · Links</title>
+
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Crect width='32' height='32' rx='7' fill='%23000000'/%3E%3Cpath d='M4 9l6 15 6-15' stroke='%23f4f5f6' stroke-width='2.6'/%3E%3Cpath d='M14 9l6 15 6-15' stroke='%23ffffff' stroke-width='2.6'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(./fonts/HankenGrotesk-300.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(./fonts/GeistMono-400.woff2) format("woff2");font-weight:400 500;font-display:swap}
+:root{--ink:#000;--ink-raised:#121212;--ink-high:#1c1c1c;--text:#fff;--mute:#9a9a9a;--mute-ink:#5a5a5a;--mint:#fff;--line:rgba(255,255,255,.12);--radius:999px}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--ink);color:var(--text);font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;align-items:center;padding:56px 20px 40px;background-image:radial-gradient(ellipse 70% 40% at 50% -10%,rgba(255,255,255,.07),transparent 70%)}
+a{color:inherit;text-decoration:none}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.head{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:420px;width:100%}
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--ink-raised);border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,255,255,.05),0 20px 50px rgba(0,0,0,.6);overflow:hidden}
+.avatar img{width:50px;height:auto;display:block}
+.name{margin:22px 0 0;line-height:0}
+.name img{width:168px;height:auto;display:block}
+.handle{margin:6px 0 0}
+.bio{margin:14px 0 0;color:var(--mute);font-size:15px;line-height:1.5;font-weight:300}
+.bio strong{color:var(--text);font-weight:500}
+</style>
+<header class="head">
+  <div class="avatar" aria-hidden="true"><img src="./logo-w.png" alt=""></div>
+  <h1 class="name"><img src="./logo-wordmark.png" alt="LAWEN"></h1>
+  <a class="mono handle" href="https://www.instagram.com/lawen.labs" target="_blank" rel="noopener">@lawen.labs</a>
+  <p class="bio">Adaptógenos funcionales en extractos concentrados.<br><strong>Datos, no relatos.</strong></p>
+</header>
+
+<style>
+.links{list-style:none;margin:32px 0 0;padding:0;width:100%;max-width:420px;display:flex;flex-direction:column;gap:14px}
+.btn{position:relative;display:flex;align-items:center;min-height:64px;padding:12px 60px;border-radius:var(--radius);background:var(--ink-raised);border:1px solid var(--line);transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);background:var(--ink-high);border-color:rgba(255,255,255,.45);outline:none}
+.btn:active{transform:scale(.985)}
+.btn .ic{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:var(--ink-high);display:grid;place-items:center}
+.btn .ic img{width:24px;height:24px;display:block}
+.btn .ic img.photo{width:34px;height:34px}
+.btn .ic svg{width:20px;height:20px;stroke:var(--mint);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn .tx{flex:1;text-align:center}
+.btn .t{display:block;font-size:15.5px;line-height:1.2;font-weight:600;letter-spacing:.01em}
+.btn .s{display:block;margin-top:3px;font-size:12.5px;color:var(--mute);font-weight:300}
+.btn.primary{background:var(--text);border-color:var(--text);color:var(--ink)}
+.btn.primary .s{color:var(--mute-ink)}
+.btn.primary .ic{background:var(--ink)}
+.btn.primary:hover{background:#fff}
+.btn .arrow{position:absolute;right:22px;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;opacity:.4}
+</style>
+<ul class="links">
+  <li><a class="btn primary" href="https://lawenlabs.com.ar" target="_blank" rel="noopener">
+    <span class="ic"><img src="./icon-cart.png" alt=""></span>
+    <span class="tx"><span class="t">Tienda online</span><span class="s">Melena de león + B12 · Reishi + vitamina C</span></span>
+    <svg class="arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+  </a></li>
+  <li><a class="btn" href="https://lawenpartners.com" target="_blank" rel="noopener">
+    <span class="ic"><img src="./icon-reishi.png" alt="" class="photo"></span>
+    <span class="tx"><span class="t">¿Querés vender LAWEN?</span><span class="s">Tiendas, espacios de salud y profesionales</span></span>
+    <svg class="arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+  </a></li>
+  <li><a class="btn" href="https://wa.me/5491169568770?text=Hola%2C%20soy%20profesional%20relacionado%20a%20la%20salud%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n%20para%20vender%20Lawen%20en%20mi%20espacio" target="_blank" rel="noopener">
+    <span class="ic"><img src="./icon-melena.png" alt="" class="photo"></span>
+    <span class="tx"><span class="t">¿Sos profesional relacionado con la salud?</span><span class="s">Trabajá con nosotros · WhatsApp</span></span>
+    <svg class="arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+  </a></li>
+</ul>
+
+<style>
+.social{display:flex;gap:10px;margin:36px 0 0;list-style:none;padding:0}
+.social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--mute);transition:color .18s,border-color .18s}
+.social a:hover{color:#fff;border-color:rgba(255,255,255,.45)}
+.social svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.foot{margin-top:auto;padding-top:48px;text-align:center}
+.foot .mono{font-size:10px;display:block}
+.foot .mono{color:var(--mute-ink)}
+</style>
+<ul class="social" aria-label="Redes">
+  <li><a href="https://www.instagram.com/lawen.labs" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></li>
+  <li><a href="https://wa.me/5491169568770" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.5-4.2A8 8 0 1 1 20 11.5z"/></svg></a></li>
+</ul>
+<footer class="foot">
+  <span class="mono">R.N.E. 02-041.560 · Industria Argentina</span>
+</footer>
+
+</body>
+</html>
